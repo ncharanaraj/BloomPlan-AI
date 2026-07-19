@@ -1,9 +1,14 @@
 # BloomPlan AI
 
 An AI-first SaaS concept for event planning. Describe an event in one sentence
-and get a full plan back: budget breakdown, timeline, checklist, guest list,
-invitation, vendor recommendations, and a gift registry — all from mocked data,
-no backend required.
+and get a full, editable plan back: budget breakdown, timeline, checklist,
+guest list, a shareable invitation, vendor recommendations with contact info
+and a map, and a gift registry. Plan generation calls the real Gemini API when
+a key is configured, falling back to a deterministic mock generator
+otherwise — either way, no custom backend of our own is required, since
+everything besides the AI call itself runs on the client. See
+[`HACKATHON.md`](./HACKATHON.md) for the problem statement, business case,
+and roadmap.
 
 ## Stack
 
