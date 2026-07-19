@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..700&family=Inter:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", ui-serif, serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  --color-bg: #FAF9FC;
+  --color-surface: #FFFFFF;
+  --color-ink: #1C1633;
+  --color-ink-soft: #453D5C;
+  --color-muted: #746C89;
+  --color-muted-soft: #A9A1BE;
+  --color-border: #ECE8F4;
+  --color-border-soft: #F3F0FA;
+
+  --color-primary: #5B4FE8;
+  --color-primary-dark: #4438D6;
+  --color-primary-light: #8B80FF;
+  --color-rose: #FF6F9C;
+  --color-rose-light: #FFB4CD;
+  --color-amber: #FFAD3E;
+  --color-mint: #21B187;
+  --color-mint-light: #D6F3E7;
+
+  --radius-xl: 1.25rem;
+  --radius-2xl: 1.75rem;
+  --radius-3xl: 2.25rem;
+
+  --shadow-soft: 0 1px 2px rgba(28, 22, 51, 0.04), 0 8px 24px -8px rgba(28, 22, 51, 0.10);
+  --shadow-card: 0 1px 2px rgba(28, 22, 51, 0.03), 0 16px 40px -12px rgba(91, 79, 232, 0.14);
+  --shadow-lifted: 0 24px 60px -16px rgba(91, 79, 232, 0.28);
+
+  --animate-float: float 7s ease-in-out infinite;
+  --animate-bloom-in: bloom-in 0.6s cubic-bezier(0.16, 1, 0.3, 1) both;
+  --animate-drift: drift 14s ease-in-out infinite;
+  --animate-fade-in: fade-in 0.2s ease-out both;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-14px) rotate(2deg); }
+}
+
+@keyframes drift {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(3%, -4%) scale(1.05); }
+}
+
+@keyframes bloom-in {
+  from { opacity: 0; transform: translateY(14px) scale(0.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--color-primary-light);
+  color: white;
+}
+
+.petal-shape {
+  border-radius: 42% 58% 63% 37% / 41% 44% 56% 59%;
+}
+
+.petal-shape-alt {
+  border-radius: 62% 38% 41% 59% / 55% 40% 60% 45%;
+}
+
+.focus-ring {
+  outline: none;
+}
+.focus-ring:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+  border-radius: 0.5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
