@@ -1,5 +1,9 @@
 # BloomPlan AI
 
+[![BloomPlan AI](https://raw.githubusercontent.com/ncharanaraj/ncharanaraj/main/BloomPlan.png)](https://bloomplanai.vercel.app/)
+
+[Open the demo](https://bloomplanai.vercel.app/) · Try planning a 30-person meetup in Bengaluru. Adjust the budget, review the timeline and export the plan as a PDF.
+
 An AI-first SaaS concept for event planning. Describe an event in one sentence
 and get a full, editable plan back: budget breakdown, timeline, checklist,
 guest list, a shareable invitation, vendor recommendations with contact info
